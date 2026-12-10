@@ -1,87 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Aadrito Hossain</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 20px;
-            line-height: 1.6;
-            color: #222;
-        }
-        h1 {
-            border-bottom: 2px solid #ddd;
-            padding-bottom: 10px;
-        }
-        a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .section {
-            margin-top: 40px;
-        }
-    </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aadrito Hossain | Quantitative Research</title>
+<style>
+:root{color-scheme:light;--ink:#182735;--muted:#506174;--line:#d9e2e9;--accent:#175c79}
+*{box-sizing:border-box}body{margin:0;background:#f7f9fb;color:var(--ink);font:16px/1.65 system-ui,Arial,sans-serif}main{max-width:940px;margin:auto;padding:56px 24px}header{border-bottom:1px solid var(--line);padding-bottom:28px}h1,h2,h3{line-height:1.2}h1{font-size:clamp(32px,6vw,54px);letter-spacing:-.04em;margin:10px 0}h2{font-size:29px;letter-spacing:-.025em}h3{font-size:20px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:700}.muted{color:var(--muted)}section{margin-top:36px}article{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,4vw,36px)}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;margin:24px 0}.metric{border-top:2px solid var(--accent);padding:10px 0}.metric strong{display:block;font-size:29px;letter-spacing:-.04em}.metric span{font-size:13px;color:var(--muted)}.chart{margin:24px 0}.bar{display:grid;grid-template-columns:140px 1fr 62px;align-items:center;gap:10px;margin:12px 0;font-size:14px}.track{height:13px;background:#e6edf2;border-radius:3px}.fill{background:#276b88;height:100%;border-radius:3px}.links{display:flex;flex-wrap:wrap;gap:10px 22px}footer{border-top:1px solid var(--line);margin-top:38px;padding-top:20px;font-size:14px}@media(max-width:480px){.bar{grid-template-columns:100px 1fr 55px;font-size:12px}}
+</style>
 </head>
-<body>
-
-<h1>Aadrito Hossain</h1>
-
-<p>
-Aspiring Quant | Quantitative Research | Python | Options & Risk Modeling
-</p>
-
-<div class="section">
-<h2>About</h2>
-<p>
-I am an aspiring quantitative finance professional currently applying to graduate school with strong interests
-in derivatives pricing, volatility modeling, and empirical asset pricing.
-This website showcases my independent research and technical projects.
-</p>
-</div>
-
-<div class="section">
-<h2>Featured Research Project</h2>
-
-<h3>Volatility Risk Premium and Market Regime Analysis</h3>
-
-<p>
-An independent empirical study of option-implied and realized volatility
-using the Black–Scholes framework and SPY market data.
-</p>
-
-<ul>
-<li>Implemented Black–Scholes pricing and implied volatility calibration</li>
-<li>Constructed volatility smiles and analyzed model misspecification</li>
-<li>Estimated realized volatility and volatility risk premia</li>
-<li>Classified market regimes and evaluated risk-adjusted performance</li>
-</ul>
-
-<p>
-<strong>Resources:</strong><br>
-<a href="https://aadritohossain.com/report/final_report.pdf" target="_blank">
-📄 Technical Report (PDF)
-</a><br>
-<a href="https://github.com/AadritoHossain/volatility-risk-premium" target="_blank">
-💻 GitHub Repository
-</a>
-</p>
-</div>
-
-
-<div class="section">
-<h2>Contact</h2>
-<p>
-Email: aadritohossain@gmail.com<br>
-LinkedIn: <a href="#">linkedin.com/in/aadritohossain</a><br>
-GitHub: <a href="https://github.com/AadritoHossain">github.com/AadritoHossain</a>
-</p>
-</div>
-
-</body>
-</html>
+<body><main>
+<header><div class="eyebrow">Quantitative finance · Research portfolio</div><h1>Aadrito Hossain</h1><p class="muted">MSE Financial Mathematics · Johns Hopkins University</p><p>Research interests: derivatives pricing, volatility modeling, empirical asset pricing and quantitative risk.</p></header>
+<section><div class="eyebrow">Featured working paper · December 2026 revision</div><article>
+<h2>Implied and Realized Variance: Evidence from SPX Options and Equity Returns</h2>
+<p>Does option-implied variance exceed subsequent realized variance, and can a signal known at month-end forecast future equity returns? This study combines an archived SPY option-calibration case with a historical SPX/VIX analysis.</p>
+<div class="metrics"><div class="metric"><strong>178</strong><span>Monthly observations, 2004–2018</span></div><div class="metric"><strong>81.5%</strong><span>Positive ex-post variance gaps</span></div><div class="metric"><strong>16.7%</strong><span>In-sample regression R²</span></div><div class="metric"><strong>0.91%</strong><span>Out-of-sample R² vs. mean</span></div></div>
+<h3>Methodology</h3><p>European Black–Scholes–Merton pricing and Brent inversion; VIX squared as a historical implied-variance proxy; aligned 21-session realized variance; HAC regression; 42-session sensitivity analysis; expanding-window forecasts that exclude unavailable outcomes.</p>
+<div class="chart" role="img" aria-label="In-sample R squared 16.73 percent versus 0.91 percent out-of-sample R squared relative to historical mean. The measures use different benchmarks and periods.">
+<h3>In-sample fit vs. forecast performance</h3><div class="bar"><span>In sample</span><div class="track"><div class="fill" style="width:83.65%"></div></div><b>16.73%</b></div><div class="bar"><span>Out of sample</span><div class="track"><div class="fill" style="width:4.55%"></div></div><b>0.91%</b></div><small class="muted">Bars use a 0–20% scale. The metrics describe different samples and benchmarks; they are not directly equivalent.</small></div>
+<h3>Findings and limitations</h3><p>The mean ex-post variance gap is positive (0.006305), but its 95% HAC confidence interval includes zero. The predictive relationship is much weaker in the later sample, and the out-of-sample improvement over a historical mean is marginal. These findings do not establish trading alpha.</p>
+<p class="muted">Fixed archival dataset, January 2004–October 2018 month-ends. Original SPY calibration: 11.09% implied volatility under stated assumptions. No historical SPY option chains or current-period performance are claimed. This AI-assisted revision is an exploratory working paper, not peer-reviewed. Historical figures were computed separately from source data; the supplied Python pipeline is available for independent reproduction.</p>
+<div class="links"><a href="report/research.html">Read working paper</a><a href="https://github.com/AadritoHossain/volatility-risk-premium">Code &amp; reproducibility</a><a href="https://github.com/AadritoHossain/volatility-risk-premium/blob/main/results/reference_summary.json">Reference results</a><a href="report/final_report.pdf">Original report (archive)</a></div>
+</article></section>
+<footer><strong>Contact</strong><p><a href="mailto:aadritohossain@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/aadritohossain">LinkedIn</a> · <a href="https://github.com/AadritoHossain">GitHub</a></p></footer>
+</main></body></html>
